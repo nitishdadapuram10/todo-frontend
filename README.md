@@ -237,6 +237,7 @@ This project is licensed under the MIT License.
 
 **Nitish Dadapuram**
 - GitHub: [@nitishdadapuram10](https://github.com/nitishdadapuram10)
+- Email: nitish6867@gmail.com
 
 ## 🤝 Contributing
 
